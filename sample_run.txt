@@ -1,0 +1,198 @@
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Add a New Book ---
+Enter Book ID: Enter Book Title: Enter Author Name: Enter Total Number of Copies: Book 'Python Programming' added successfully.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Add a New Book ---
+Enter Book ID: Enter Book Title: Enter Author Name: Enter Total Number of Copies: Book 'Data Structures' added successfully.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Library Book List ---
+ID      Title                    Author              Total   Available 
+-----------------------------------------------------------------------
+B101    Python Programming       R. Nair             3       3         
+B102    Data Structures          S. Rao              2       2         
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Search a Book ---
+Enter Book ID or Title to search: ID      Title                    Author              Total   Available 
+-----------------------------------------------------------------------
+B101    Python Programming       R. Nair             3       3         
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Issue a Book ---
+Enter Book ID to issue: Book 'Python Programming' issued successfully. Available copies now: 2.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Issue a Book ---
+Enter Book ID to issue: Book 'Python Programming' issued successfully. Available copies now: 1.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Issue a Book ---
+Enter Book ID to issue: Book 'Python Programming' issued successfully. Available copies now: 0.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Issue a Book ---
+Enter Book ID to issue: Sorry, 'Python Programming' is currently out of stock.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Return a Book ---
+Enter Book ID to return: Book 'Python Programming' returned successfully. Available copies now: 1.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Return a Book ---
+Enter Book ID to return: Error: All copies of this book are already in the library.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Search a Book ---
+Enter Book ID or Title to search: No matching book found.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Add a New Book ---
+Enter Book ID: Error: A book with ID 'B101' already exists.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): Invalid choice. Please enter a number between 1 and 6.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): Invalid choice. Please enter a number between 1 and 6.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Library Book List ---
+ID      Title                    Author              Total   Available 
+-----------------------------------------------------------------------
+B101    Python Programming       R. Nair             3       1         
+B102    Data Structures          S. Rao              2       2         
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): 
+--- Add a New Book ---
+Enter Book ID: Enter Book Title: Enter Author Name: Enter Total Number of Copies: Error: Please enter a valid whole number for copies.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): Invalid choice. Please enter a number between 1 and 6.
+
+===== SMART LIBRARY MANAGEMENT SYSTEM =====
+1. Add a New Book
+2. Display All Books
+3. Search a Book
+4. Issue a Book
+5. Return a Book
+6. Exit
+Enter your choice (1-6): Thank you for using the Smart Library Management System. Goodbye!
